@@ -8,7 +8,7 @@
 		"dotenv": "^18.0.10",
 		"fuzzyset": "^1.0.7",
 		"keyv": "^6.2.0",
-		"node-html-parser": "^9.0.16",
+		"node-html-parser": "^9.0.22",
 		"pino": "^10.4.0"
 	},
 	"devDependencies": {
